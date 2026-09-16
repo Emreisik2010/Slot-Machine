@@ -4,7 +4,7 @@ mynumber = list(range(0,10))
 
 count=0
 
-while True:
+while count<10:
 
     count+=1
 
@@ -23,5 +23,4 @@ while True:
         break
 
     else:
-       
-        print(f"Try Again {count}: {nb1} {nb2} {nb3} - You Lose")
+        print(f"Try Again , your try count is {count} and here is your number of jackpot: {nb1} {nb2} {nb3} - You Lose")
